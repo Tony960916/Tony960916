@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future Vision | 創新門戶</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background: #050505; color: white; overflow-x: hidden; }
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass:hover {
+            background: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transform: translateY(-5px);
+        }
+        .gradient-bg {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(circle at 50% 50%, #1a1a2e 0%, #050505 100%);
+            z-index: -1;
+        }
+        .glow-dot {
+            position: absolute;
+            width: 300px; height: 300px;
+            background: rgba(59, 130, 246, 0.2);
+            filter: blur(80px);
+            border-radius: 50%;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body>
+    <div class="gradient-bg"></div>
+    <div class="glow-dot" style="top: 10%; left: 10%;"></div>
+    <div class="glow-dot" style="bottom: 10%; right: 10%; background: rgba(147, 51, 234, 0.15);"></div>
+
+    <nav class="flex justify-between items-center py-6 px-10">
+        <div class="text-2xl font-black tracking-tighter">NEXUS.</div>
+        <div class="hidden md:flex gap-8 text-sm uppercase tracking-widest text-gray-400">
+            <a href="https://zh.wikipedia.org/zh-tw/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%98" class="hover:text-white">經歷</a>
+            <a href="https://zh.wikipedia.org/wiki/%E7%88%B1%E6%B3%BC%E6%96%AF%E5%9D%A6%E6%A1%A3%E6%A1%88" class="hover:text-white">爭議</a>
+            <a href="https://v3-statics.mirrormedia.mg/images/20180903154523-b65cb59c689a25b0dcbbab5f6de38e8b-w2400.jpg" class="hover:text-white">配偶</a>
+        </div>
+        <button class="glass px-6 py-2 rounded-full text-sm font-medium">聯繫我們</button>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-6 py-10">
+        
+        <div class="grid grid-cols-1 md:grid-cols-4 grid-rows-4 gap-4 h-auto md:h-[800px]">
+            
+            <div class="glass md:col-span-2 md:row-span-2 p-10 flex flex-col justify-end rounded-3xl relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-blue-500 to-purple-500"></div>
+                <h1 class="text-5xl font-bold leading-tight mb-4">王柏陽<br>(Tony)</h1>
+                <p class="text-gray-400 max-w-sm">一名學生及鐵板商師傅，他炒的鐵板燒在全球數一數二，曾獲得米其林三星認證</p>
+            </div>
+
+            <div class="glass md:col-span-1 md:row-span-2 p-8 rounded-3xl flex flex-col items-center justify-center text-center">
+                <div class="w-16 h-16 bg-blue-500/20 rounded-2xl flex items-center justify-center mb-4">
+                    <svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-2">特長</h3>
+                <p class="text-sm text-gray-400">12國語言、後空翻、下廚、多種樂器、特長、建築學、心理學、微積分大師.....。</p>
+            </div>
+
+            <div class="glass md:col-span-1 md:row-span-1 p-6 rounded-3xl">
+                <span class="text-xs uppercase text-gray-500 font-bold tracking-widest">Trusted By</span>
+                <div class="mt-4 flex flex-wrap gap-4 opacity-50">
+                    <div class="w-8 h-8 bg-white rounded-full"></div>
+                    <div class="w-8 h-8 bg-white rounded-full"></div>
+                    <div class="w-8 h-8 bg-white rounded-full"></div>
+                </div>
+            </div>
+
+            <div class="glass md:col-span-1 md:row-span-2 p-8 rounded-3xl flex flex-col justify-between">
+                <div>
+                    <div class="text-4xl font-black text-blue-500">183</div>
+                    <div class="text-gray-400 text-sm mt-1">身高</div>
+                </div>
+                <div class="border-t border-white/10 pt-4">
+                    <div class="text-4xl font-black text-purple-500">70</div>
+                    <div class="text-gray-400 text-sm mt-1">體重</div>
+                </div>
+            </div>
+
+            <div class="glass md:col-span-2 md:row-span-1 p-8 rounded-3xl flex items-center justify-between">
+                <div>
+                    <h3 class="text-lg font-bold">2026 年度報告現已發布</h3>
+                    <p class="text-gray-400 text-sm">此人智商全球排名第一</p>
+                </div>
+                <button class="bg-white text-black px-4 py-2 rounded-xl font-bold hover:scale-105 transition">閱讀</button>
+            </div>
+
+            <div class="glass md:col-span-1 md:row-span-1 p-6 rounded-3xl flex items-center justify-center gap-4">
+                <p>有任何問題？歡迎透過 <a href="https://www.instagram.com/tony._.27916/" target="_blank" style="color: #E1306C; font-weight: bold;"><i class="fab fa-instagram"></i> @Tony帳號</a> 私訊我們！</p>
+            </div>
+
+        </div>
+    </main>
+</body>
+</html>
